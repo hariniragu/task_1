@@ -1,0 +1,42 @@
+# Task 1 – Data Cleaning and Preprocessing
+
+## Internship: Data Analyst
+
+### Dataset Used: Auto Sales Data
+
+This repository contains the work completed for Task 1 of the data analyst internship, which involved cleaning and preprocessing a raw sales dataset.
+
+---
+
+## Tools and Technologies
+- Python 3
+- Pandas library
+
+---
+
+## Cleaning Steps Performed
+
+1. Renamed all column headers to lowercase and replaced spaces with underscores for consistency.
+2. Filled missing values:
+   - `day`: Replaced missing value with 1
+   - `age_group`: Inferred based on `customer_age`
+   - `product_description`: Filled with "Unknown"
+   - `order_quantity`: Replaced missing value with the median of the column
+3. Ensured proper data types for numerical and text columns
+4. Verified that there were no duplicate records in the dataset
+
+---
+
+## Repository Contents
+
+| File                      | Description                                      |
+|---------------------------|--------------------------------------------------|
+| `bk_sales_data_final.csv` | Cleaned dataset ready for analysis               |
+| `cleaning_script.py`      | Python script used for data cleaning             |
+| `README.md`               | Summary and explanation of the task              |
+
+---
+
+## Outcome
+
+The cleaned dataset is now structured, complete, and ready for further analysis or modeling tasks. This task demonstrates fundamental data preprocessing techniques used in real-world data analysis workflows.
